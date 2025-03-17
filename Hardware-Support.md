@@ -11,15 +11,15 @@ However the following table shows what functionality can be expected for a given
 
 | Generation                          | Clocks configuration | Power limit | Power states | Fan control | Notes                                             |
 |-------------------------------------|----------------------|-------------|--------------|-------------|---------------------------------------------------|
-| Southern Islands (HD 7000)          | ❌            | ❓   | ❓    | ❓   | Requires the `amdgpu.si_support=1` kernel option  |
-| Sea Islands (R7/R9 200)             | ❌            | ❓   | ❔    | ❔   | Requires the `amdgpu.cik_support=1` kernel option |
-| Volcanic Islands (R7/R9 300)        | ❌            | ❓   | ❔    | ❔   |                                                   |
-| Arctic Islands/Polaris (RX 400-500) | ✅            | ✅   | ✅    | ✅   |     |
-| Vega                                | ✅            | ✅   | ✅    | ✅   |                                                   |
-| RDNA1 (RX 5000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
-| RDNA2 (RX 6000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
-| RDNA3 (RX 7000)                     | ✅            | ✅   | ✅    | ✅*  | Fan zero RPM mode is enabled by default even with a custom fan curve, and requires kernel 6.13 to be disabled. The power cap is sometimes reported lower than it should be. See [#255](https://github.com/ilya-zlobintsev/LACT/issues/255) for more info.   | 
 | RDNA4 (RX 9000)                     | ✅           | ✅    | ❔   | ✅   | Requires recent kernel and firmware versions. Fan zero RPM option will be available with Linux 6.15+ |
+| RDNA3 (RX 7000)                     | ✅            | ✅   | ✅    | ✅*  | Fan zero RPM mode is enabled by default even with a custom fan curve, and requires kernel 6.13 to be disabled. The power cap is sometimes reported lower than it should be. See [#255](https://github.com/ilya-zlobintsev/LACT/issues/255) for more info.   | 
+| RDNA2 (RX 6000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
+| RDNA1 (RX 5000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
+| Vega                                | ✅            | ✅   | ✅    | ✅   |                                                   |
+| Arctic Islands/Polaris (RX 400-500) | ✅            | ✅   | ✅    | ✅   |     |
+| Volcanic Islands (R7/R9 300)        | ❌            | ❓   | ❔    | ❔   |                                                   |
+| Sea Islands (R7/R9 200)             | ❌            | ❓   | ❔    | ❔   | Requires the `amdgpu.cik_support=1` kernel option |
+| Southern Islands (HD 7000)          | ❌            | ❓   | ❓    | ❓   | Requires the `amdgpu.si_support=1` kernel option  |
 
 GPUs not listed here will still work, but might not have full functionality available.
 Monitoring/system info will be available everywhere. Integrated GPUs might also only have basic configuration available.
