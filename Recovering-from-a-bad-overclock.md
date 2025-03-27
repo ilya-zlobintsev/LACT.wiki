@@ -3,6 +3,9 @@ If you've overclocked your GPU into an unstable state, you might want to reset t
 Whenever you change OC related settings, LACT will wait for the settings to be confirmed in a dialog before saving them to the system config.
 In most cases this prevents you from saving settings that cause a GPU crash, letting you reset them through the UI normally.
 
+![image](https://github.com/user-attachments/assets/3f432632-b458-4e3a-a453-57a374c1841b)
+
+
 However, in some situations it is possible that overclock settings have already been confirmed and saved to config, but found to be unstable later. In the worst-case scenario, the unstable overclock might cause a GPU crash before being able to log into a graphical session and reset the settings.
 
 In order to recover from this situation LACT supports a special boot option. If `lact-reset` is specified in the kernel boot parameters, the config will get reset and the old one will be backed up under a different filename in `/etc/lact`.
