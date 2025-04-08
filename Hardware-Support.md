@@ -36,3 +36,7 @@ Functionality status on Intel GPUs:
 - Power limit - works on ARC dGPUs. The maximum power limit might not be reported by the GPU, so the UI will change depending on the current limit
 - Monitoring - most values are shown on devices where they are applicable, dGPU temperature and fan speed reading might need a recent kernel version
 - Fan control - not supported by the driver
+
+## Laptops
+
+Fan monitoring or control might not be available on some laptops, because the fan is physically not connected through the GPU. This is a matter of hardware design, do not open issues regarding this. On such systems you should use other software for fan control which handles all fans instead of GPU only, such as [CoolerControl](https://gitlab.com/coolercontrol/coolercontrol).
