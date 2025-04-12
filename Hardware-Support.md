@@ -26,8 +26,11 @@ Monitoring/system info will be available everywhere. Integrated GPUs might also 
 
 ## Nvidia
 
-Anything Maxwell (900 series) or newer should generally work. 
-A recent driver version is highly recommended, as older versions have shown to have issues with certain configuration options such as clockspeed settings.
+Anything Maxwell (900 series) or newer should generally work for most features.
+
+Locked clocks functionality is supported on Volta+ (16/20 series for consumer cards) for GPU clocks and Ampere+ (30 series) for VRAM clocks.
+
+A recent driver version is highly recommended, as older versions have shown to have issues with certain configuration options such as clockspeed settings. Clockspeed offsets are recommended to be used on driver 565 or newer, and will not show up on versions lower than 555.
 
 ## Intel
 
