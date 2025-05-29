@@ -14,3 +14,10 @@ Enabling overdrive requires the `ppfeaturemask` option to be set in the amdgpu d
 To disable overdrive:
 - If you enabled it through LACT, select the "disable overclocking" option in the dropdown menu.
 - If you set the boot option yourself, remove it.
+
+### NixOS
+
+To enable overdrive on NixOS, you can set the following flag in system configuration:
+```nix
+hardware.amdgpu.overdrive.enable = true;
+```
