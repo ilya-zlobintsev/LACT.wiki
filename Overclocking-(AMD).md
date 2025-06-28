@@ -21,3 +21,19 @@ To enable overdrive on NixOS, you can set the following flag in system configura
 ```nix
 hardware.amdgpu.overdrive.enable = true;
 ```
+
+### Fedora Atomic (Silverblue, Kionite, Bazzite etc)
+
+Note: if you're using Bazzite, overdrive is enabled automatically when you run `ujust install-lact`
+
+
+Enable overdrive:
+```
+rpm-ostree kargs --append-if-missing=$(printf 'amdgpu.ppfeaturemask=0x%x\n' "$(($(cat /sys/module/amdgpu/parameters/ppfeaturemask) | 0x4000))")
+```
+
+
+Disable overdrive:
+```
+rpm-ostree kargs --delete-if-present=$(printf 'amdgpu.ppfeaturemask=0x%x\n' "$(($(cat /sys/module/amdgpu/parameters/ppfeaturemask) | 0x4000))")
+```
