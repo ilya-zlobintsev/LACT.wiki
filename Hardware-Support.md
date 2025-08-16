@@ -16,7 +16,7 @@ However the following table shows what functionality can be expected for a given
 | RDNA2 (RX 6000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
 | RDNA1 (RX 5000)                     | ✅            | ✅   | ✅    | ✅   |                                                   |
 | Vega                                | ✅            | ✅   | ✅    | ✅   |                                                   |
-| Arctic Islands/Polaris (RX 400-500) | ✅            | ✅   | ✅    | ✅   |     |
+| Arctic Islands/Polaris (RX 400-500) | ✅            | ✅   | ✅    | ✅   | Switching fan control mode back to automatic (including on system shutdown) results in broken fan control and coil whine. This is a known driver-side bug. |
 | Volcanic Islands (R7/R9 300)        | ❌            | ❓   | ❔    | ❔   |                                                   |
 | Sea Islands (R7/R9 200)             | ❌            | ❓   | ❔    | ❔   | Requires the `amdgpu.cik_support=1` kernel option |
 | Southern Islands (HD 7000)          | ❌            | ❓   | ❓    | ❓   | Requires the `amdgpu.si_support=1` kernel option  |
