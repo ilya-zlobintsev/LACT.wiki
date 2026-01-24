@@ -29,6 +29,12 @@ Starting with kernel 6.19, it's the default driver for them. On older versions y
 GPUs not listed here will still work, but might not have full functionality available.
 Monitoring/system info will be available everywhere. Integrated GPUs might also only have basic configuration available.
 
+### Fan control on RDNA3 and newer
+
+Starting with RDNA3, custom fan curves are handled by the GPU's firmware on its own, rather than through LACT setting the fan speed in real time. 
+
+This means that certain features are not supported, such as selecting which sensor is used for the curve. This is a hardware limitation.
+
 ## Nvidia
 
 Anything Maxwell (900 series) or newer should generally work for most features.
