@@ -23,6 +23,8 @@
 
 - ## How to undervolt Nvidia GPUs
 
+    **The below text is outdated, as there is a VF curve editor now. It is kept here since the old method might still be useful.**
+
     Nvidia GPUs don't expose voltage control directly, but it is possible to achieve a pseudo-undervolt by combining the locked clocks option with a positive clockspeed offset.
     This will force the GPU to run at a voltage that's constrained by the locked clocks, while achieving a higher clockspeed due to the offset.
 
