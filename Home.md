@@ -1,1 +1,1 @@
-Welcome to the LACT wiki!
+The wiki now lives in the repo itself, please look [here](https://github.com/ilya-zlobintsev/LACT/blob/master/docs/Navigation.md).
